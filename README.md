@@ -1,16 +1,28 @@
-## Hi there 👋
+#  Yasmin Angel
+**`Estudante de Python`**
 
-<!--
-**legnnah/Legnnah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Me chamo Yasmin Angel, tenho 17 anos e atualmente estou cursando o Ensino Médio. A área da tecnologia se tornou algo interessante para mim, o que despertou meu desejo de ingressar nesse ramo para aprender continuamente, desenvolver minhas habilidades e contribuir de forma significativa para projetos inovadores. Tenho interesse em adquirir novos conhecimentos, crescer profissionalmente e colaborar para soluções que façam a diferença no dia a dia das pessoas.
 
-Here are some ideas to get you started:
+[![Email](https://img.shields.io/badge/Email-9370DB?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yasminangel2026@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+### 📊 Estatísticas
+
+<p>
+  <img 
+    align="left" 
+    alt="GitHub Stats" 
+    height="200" 
+    style="padding-right: 10px;" 
+    src="https://github-readme-stats.vercel.app/api?username=legnnah&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
+  />
+
+<img 
+      align="left" 
+      alt="GitHub Stats" 
+      height="200" 
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=legnnah&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
+  />
+
+</p>
